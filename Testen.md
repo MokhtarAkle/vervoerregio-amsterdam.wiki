@@ -17,6 +17,6 @@
 ## Netwerk
 ![image](https://github.com/MokhtarAkle/vervoerregio-amsterdam/assets/45001009/c797a993-5c16-49e1-ae06-29bb7f3f01db)
 
-Conclusie
+# Conclusie
 
 De performance is over het algemeen erg goed maar er zijn nog een paar verbeterpunten. Er is nog een redelijk grote LCP in bepaalde gevallen, het kan zijn dat iets de h1 blokt van meteen verschijnen maar dit moet verder onderzoekt worden. Verder zou een toevoeging van lazy loading kunnen helpen met wat extra performance op kleinere schermen. Ten slotte moeten alle fonts of preloaded zijn of zelf hosted zijn voor de beste performance.
