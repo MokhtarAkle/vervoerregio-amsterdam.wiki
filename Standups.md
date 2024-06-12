@@ -1,27 +1,34 @@
 # Dagelijkse standups met mijn team
 ## 13-05-2024
-Vandaag is Ivar bij het team gekomen van Platform grote thema's. Wij zijn gelijk goed begonnen door een standup te doen. In de standup vertelde Mokhtar dat hij hem zou introduceren aan het project en ervoor zorgt dat hij overal toegang tot heeft. Verder gaat Mokhtar de rest van de dag door met een van de openstaande taken, het werken aan performance. Als laatst gaat Ivar beginnen met de verschillende delen van het project te analyseren.
+Vandaag is Mokhtar bij het team gekomen van Vervoerregio Amsterdam. Wij zijn gelijk goed begonnen door een standup te doen. In de standup vertelde Rayan dat hij hem zou introduceren aan het project en ervoor zorgt dat hij overal toegang tot heeft. Verder gaat Rayan de rest van de dag door met een van de openstaande taken, het werken aan de popup. Als laatst gaat Mokhtar beginnen met de analyse voor de automatische accessibility checker.
 
 ## 15-05-2024
-Vandaag zijn we begonnen met de bestaande planning doornemen en hier aan toe te voegen. Vervolgens is Mokhtar verder gegaan met de performance verbeteren terwijl Ivar begonnen is met verschillende CSS validator errors oplossen.
+Vandaag hebben wij nog een standup gehouden, hierin vertelde Rayan dat hij verder zou gaan met de popup, hij liep namelijk tegen wat problemen aan en gaat het nu op een andere manier bouwen. Mokhtar gaat verder met onderzoek doen naar de accessibility checker.
 
 ## 17-05-2024
-Vandaag is Mokhtar gaan werken aan verschillende wensen van de opdrachtgever terwijl Ivar is gaan werken aan verschillende CSS en HTML validator errors.
+In de standup van vandaag vertelde Rayan dat hij verder ging met een wat belangrijkere taak, namelijk het verbeteren van de detailpage. Rayan gaat de code opschonen en de pagina wat overzichtelijker maken. Mokhtar gaat vandaag beginnen met experimenteren met het mappen van data.
 
 ## 20-05-2024
-Mokhtar is vandaag verder gegaan met de verschillende wensen van de opdrachtgever en Ivar is begonnen met verschillende losstaande issues op te lossen. 
+Rayan vertelde vandaag dat hij verder ging met het optimaliseren van de detailpage, Mokhtar is nu bezig met het integreren naar een svelte project.
 
 ## 22-05-2024
-Ivar gaat vandaag beginnen met kijken naar de consistentie op de desktoppgaina. Mokhtar gaat werken aan de sub tags functionaliteit van de upload form.
+Rayan gaat vandaag verder aan de slag met het formulier, hij gaat een post naar hygraph bouwen en het formulier nog wat optimaliseren met css. Mokhtar gaat vandaag verder aan de slag met de accessibility checker in zijn opgezette svelte project.
 
-## 24-05-2024
-Mokhtar gaat verder met de sub tags front end terwijl Ivar verder gaat met de consistentie van de desktoppagina corrigeren.
+## 24-04-2024
+Mokhtar gaat vandaag de accessibility checker implementeren. Rayan gaat verder met het formulier en een probleem oplossen met vercel. Mokhtar liep tegen problemen aan hiermee dus gaat hij een docent om hulp vragen.
 
-## 27-05-2024
-Vandaag begint Mokhtar met de toevoeging van meerdere bestanden in de upload form. Ivar is begonnen aan de consistentie van de mobiele site verbeteren.
+## 27-04-2024
+Vandaag gaat Mokhtar beginnen met Axe implementeren in het project na advies te krijgen van docenten. Rayan gaat werken aan formulier enhancements na het probleem opgelost te hebben.
 
-## 06-05-2024
-Mokhtar gaat vandaag verder met front end implementatie van de bestanden upload en Ivar is verder gegaan met de consistentie van de mobiele site.
+## 29-05-2024
+Vandaag gaat Mokhtar beginnen met Lighthouse analyseren in plaats van Axe en is Rayan gaan werken aan het posten van de formulierdata naar hygraph. Rayan heeft hier om hulp voor gevraagd bij Mokhtar.
 
-## 08-05-2024  
-Vandaag maakt Mokhtar zijn verschillende functionaliteiten af terwijl Ivar nogmaals alles gaat valideren en eventuele problemen oplost.
+## 31-05-2024  
+Vandaag begint Mokhtar Lighthouse te implementeren in het svelte projecte en begint Rayan met vertalingen maken voor de verschillende criteria na zijn vorige probleem op te lossen.
+
+## 03-06-2024 
+Vandaag gaat Mokhtar verder met de Lighthouse implementatie en voegt Rayan de vertaling toe aan de website via Hygraph.
+
+## 05-06-2024
+Vandaag zet Mokhtar de puntjes op de i voor zijn huidige implementatie van de toegankelijkheidschecker en maakt Rayan de volledige vertaal functionaliteit af.
+
